@@ -31,7 +31,7 @@ cloud-composer-etl-pipeline/
 │── architecture/
 │ └── architecture.png
 │── bigquery/
-│ └── (optional schema or SQL files)
+│ └── schema_customer.json
 │── README.md
 │── .gitignore
 
