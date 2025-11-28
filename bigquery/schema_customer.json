@@ -1,0 +1,7 @@
+[
+  {"name": "user_id", "type": "STRING"},
+  {"name": "age", "type": "STRING"},
+  {"name": "gender", "type": "STRING"},
+  {"name": "occupation", "type": "STRING"},
+  {"name": "zip_code", "type": "STRING"}
+]
